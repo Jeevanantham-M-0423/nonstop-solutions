@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nonstop Solutions creates digital products that solve real-life problems.">
+  <title>NonstopSolutions | Practical digital solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">N</span> Nonstop<span>Solutions</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content reveal">
+        <p class="eyebrow">DIGITAL TOOLS FOR REAL LIFE</p>
+        <h1>Real problems.<br><span>Better tools.</span></h1>
+        <p class="hero-copy">We build simple digital products that take the hassle out of everyday tasks.</p>
+        <a class="button button-primary" href="#services">Explore what we do <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="status-dot"></span> Small team. Real-world thinking.</div>
+      </div>
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+      <div class="hero-card">
+        <span class="card-kicker">FROM PROBLEM TO PROGRESS</span>
+        <strong>Useful ideas<br>in action.</strong>
+        <span class="card-line"></span>
+        <small>People first. Technology second.</small>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">HOW WE CAN HELP</p><h2>Small fixes. Real progress.</h2></div>
+          <p>We start with what people need, then choose the simplest useful solution.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">⌘</div><span class="service-number">01</span>
+            <h3>Simple web apps</h3><p>Build easy-to-use tools that make everyday tasks quicker and clearer.</p>
+          </article>
+          <article class="service-card featured reveal">
+            <div class="service-icon">↗</div><span class="service-number">02</span>
+            <h3>Workflow tools</h3><p>Replace repetitive steps with simple digital processes people can rely on.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">✳</div><span class="service-number">03</span>
+            <h3>Product planning</h3><p>Find the right problem to solve and shape a useful first version.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section container reveal" id="about">
+      <div>
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>Listen first.<br><span>Build with care.</span></h2>
+      </div>
+      <div class="intro-copy">
+        <p>Nonstop Solutions is a small startup creating digital tools around people's everyday needs, not technology for its own sake. A good solution starts with listening, understanding the problem, and making the next step easier.</p>
+        <p class="muted">Thoughtful people. Straightforward technology. Useful results.</p>
+      </div>
+    </section>
+
+    <section class="team section" id="team">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">THE PEOPLE BEHIND THE WORK</p><h2>Meet our team.</h2></div>
+          <p>A curious, hands-on team turning good ideas into helpful digital tools.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-member reveal">
+            <div class="team-member-icon" aria-hidden="true"></div>
+            <h3>Adithya</h3><p>Project Lead</p>
+          </article>
+          <article class="team-member reveal">
+            <div class="team-member-icon" aria-hidden="true"></div>
+            <h3>Maya</h3><p>Design Lead</p>
+          </article>
+          <article class="team-member reveal">
+            <div class="team-member-icon" aria-hidden="true"></div>
+            <h3>Jegathees</h3><p>Software Developer</p>
+          </article>
+          <article class="team-member reveal">
+            <div class="team-member-icon" aria-hidden="true"></div>
+            <h3>Sam</h3><p>Customer Relationship Manager</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="callout container reveal">
+      <div><p class="eyebrow">HAVE A GOOD IDEA?</p><h2>Let's make it<br>happen.</h2></div>
+      <a class="button button-light" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="contact section container reveal" id="contact">
+      <div><p class="eyebrow">GET IN TOUCH</p><h2>Say hello.</h2><p class="muted">Have a question or an idea? Send us a message.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us a little about it..." required></textarea>
+        <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">N</span> Nonstop<span>Solutions</span></a><p>© <span id="year"></span> Nonstop Solutions. Built to make life easier.</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
